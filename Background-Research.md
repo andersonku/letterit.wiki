@@ -29,6 +29,9 @@ Basic Google search terms:
 * Garden: Stay in Touch - https://apps.apple.com/us/app/garden-stay-in-touch/id1230466454
   * Reminder
   * Notes
+* Personal CRM
+  * Dex -- https://getdex.com/
+* LongWalks -- answer a prompt a day & connect meaningfully -- https://www.longwalks.com/
 
 ## Common Pain Points
 * Making the first move
